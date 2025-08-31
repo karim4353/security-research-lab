@@ -1,0 +1,14 @@
+# Python bytecode
+*.pyc
+__pycache__/
+
+# Build directory
+build/
+
+# Compiled objects and binaries
+*.o
+*.exe
+
+# Model files (ignore contents but keep the directory)
+data/models/*
+!data/models/.gitkeep

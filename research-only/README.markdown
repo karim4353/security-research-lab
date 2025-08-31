@@ -1,0 +1,2 @@
+# Research-Only Code
+This directory contains code (`client.c`, `server.py`) for controlled lab research only. It includes functionalities that simulate malicious behavior for educational purposes in a secure, isolated environment. **This code must not be used outside a controlled lab, distributed, or deployed on any non-authorized systems.** Usage is restricted to ethical security research under strict company and legal oversight.
